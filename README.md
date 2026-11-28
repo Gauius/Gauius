@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Gaspar 👋
 
-<!--
-**Gauius/Gauius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security Analyst in Singapore. At work, I script and automate security tasks: vulnerability reporting, compliance tracking and alert handling.
 
-Here are some ideas to get you started:
+On my own time, I'm learning to build AI automation and agents with **n8n** and **Claude**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I work with
+
+- **Scripting:** Python, PowerShell, Batch
+- **Automation:** Power Automate, n8n (learning)
+- **AI:** Microsoft Copilot (enterprise), Claude API, Claude Code, Gemini API
+- **Security & IT:** Vulnerability management, SCCM, Active Directory, CrowdStrike, network troubleshooting
+- **Web:** JavaScript, React, Node.js, Express, Tailwind
+
+### 🚀 Featured project
+
+**[LabPulse](https://github.com/Gauius/LabPulse)**: a personal project that helps family members understand their medical lab reports. Upload a report, and AI explains the results in plain language.
+
+### 📈 Currently building
+
+An 8-week AI automation portfolio: vulnerability report automation, an AI report assistant, a helpdesk triage agent and an EOL compliance agent.
+
+### 🤝 Open to
+
+Remote roles in AI automation and security automation.
