@@ -14,7 +14,7 @@ On my own time, I'm learning to build AI automation and agents with **n8n** and 
 
 ### 🚀 Featured project
 
-**[LabPulse](https://github.com/Gauius/LabPulse)**: a personal project for relatives in rural areas, where it's hard to see a doctor. Upload a lab report, and AI explains the results in plain language.
+**[LabPulse](https://github.com/Gauius/LabPulse)**: a personal project for relatives in far places, where it's hard to see a doctor. Upload a lab report, and AI explains the results in plain language.
 
 ### 📈 Currently building
 
